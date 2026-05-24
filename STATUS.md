@@ -1,14 +1,19 @@
-# Status
+# purescript-stakeholder Status
 
-This repository is scaffold-only for the PureScript HorizonLanguage target. It contains baseline coordination files only. No deterministic runtime validation is claimed.
+- Phase target: deterministic first tranche
+- Phase state: native-validated local tranche
+- Program state: local deterministic widening
+- Publication state: local only, no upstream tracking, no push
+- Current implementation: PureScript compiled module exports canonical family catalog JSON; a minimal Node runner provides terminal argument parsing and deterministic rendering from that compiled catalog
 
-## Horizon target
+## Evidence
 
-- Language id: purescript
-- Display name: PureScript
-- Horizon status: future-wave
-- Target class: parity-target
-- Repository: purescript-stakeholder
-## Scaffold scope
+- `python3 scripts/validate_scaffold.py`
+- `make compiler-proof`
+- `make test`
 
-Current status: scaffold-only. Runtime implementation, fixture parity, CI proof, and deterministic validation are not present.
+## Open
+
+- Docker validation is deferred for M1 resource safety.
+- Full live-provider/runtime support is deferred to the second-pass provider rollout wave.
+- Publication remains blocked by the local-only policy for horizon scaffold and small-tranche work.
